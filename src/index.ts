@@ -3,6 +3,7 @@ import ScalarApiReference from "@scalar/fastify-api-reference";
 
 import { todosRoutes } from "./routes/todo";
 import { server } from "./server";
+import { bingoRoutes } from "./routes/bingo";
 
 // Código de inicialização aqui
 async function bootstrap() {
@@ -24,6 +25,7 @@ async function bootstrap() {
     });
 
     // Registrar rotas
+    server.register(bingoRoutes, { prefix: "/bingo" });
     server.register(todosRoutes, { prefix: "/todos" });
 
     server.log.info("Rotas registradas com sucesso.");

@@ -6,3 +6,6 @@ dist
 
 # arquivos de ambiente
 .env
+
+# arquivos PDF gerados
+*.pdf
